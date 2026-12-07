@@ -30,9 +30,9 @@ authors:
     affiliation: "Tohoku University (東北大学)"
     orcid: "https://orcid.org/0000-0003-0256-1904"
 title: "DCDA_3D_inversion: 3D stress inversion from DCDA values of cores from boreholes in different directions"
-version: "1.0.0"
+version: "1.0.1"
 # DOI: added in v1.0.1 after Zenodo assigns it. Replace XXXXXXX with the Zenodo number and remove "# " at the start of the next line.
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.24920740"
 # date-released: change to the date of the GitHub release (YYYY-MM-DD).
 date-released: "2026-12-07"
 url: "https://github.com/RitsHiroshiO/DCDA_3D_inversion"

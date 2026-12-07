@@ -134,9 +134,9 @@ In 2026, the code of all sessions was revised and extended through discussions w
 
 Each repository has a `CITATION.cff` file. GitHub shows it as **Cite this repository** (on the right of the repository page), with the text in APA and BibTeX formats.
 
-- Session 1: Ogasawara, H., Funato, A., Ito, T. and Yabe, Y. (2026) DCDA_background: background theory of DCDA in a 3D stress field (MATLAB course material, version 1.0.0). https://github.com/RitsHiroshiO/DCDA_background. DOI: to be assigned by Zenodo
-- Session 2: Ogasawara, H., Funato, A., Ito, T., Ishida, A., Mima, Y., Tadokoro, R. and Yabe, Y. (2026) DCDA_single_core_screening: fitting and screening of the sections of a single DCDA core (MATLAB course material, version 1.0.0). https://github.com/RitsHiroshiO/DCDA_single_core_screening. DOI: to be assigned by Zenodo
-- Session 3: Ogasawara, H., Higashi, M., Mima, Y., Funato, A., Ito, T. and Yabe, Y. (2026) DCDA_3D_inversion: 3D stress inversion from DCDA values of cores from boreholes in different directions (MATLAB course material, version 1.0.0). https://github.com/RitsHiroshiO/DCDA_3D_inversion. DOI: to be assigned by Zenodo
+- Session 1: Ogasawara, H., Funato, A., Ito, T. and Yabe, Y. (2026) DCDA_background: background theory of DCDA in a 3D stress field (MATLAB course material). https://github.com/RitsHiroshiO/DCDA_background. [DOI: 10.5281/zenodo.24918857](https://doi.org/10.5281/zenodo.24918857)
+- Session 2: Ogasawara, H., Funato, A., Ito, T., Ishida, A., Mima, Y., Tadokoro, R. and Yabe, Y. (2026) DCDA_single_core_screening: fitting and screening of the sections of a single DCDA core (MATLAB course material). https://github.com/RitsHiroshiO/DCDA_single_core_screening. [DOI: 10.5281/zenodo.24920466](https://doi.org/10.5281/zenodo.24920466)
+- Session 3: Ogasawara, H., Higashi, M., Mima, Y., Funato, A., Ito, T. and Yabe, Y. (2026) DCDA_3D_inversion: 3D stress inversion from DCDA values of cores from boreholes in different directions (MATLAB course material). https://github.com/RitsHiroshiO/DCDA_3D_inversion. [DOI: 10.5281/zenodo.24920740](https://doi.org/10.5281/zenodo.24920740)
 
 Also cite Funato and Ito (2017) for the DCDA method, and Ogasawara et al. (2024) when you use the 3D stress inversion or its data.
 
@@ -145,6 +145,8 @@ Also cite Funato and Ito (2017) for the DCDA method, and Ogasawara et al. (2024)
 This code could not have been developed without the DCDA measurements of a total of 551 cores from four gold mines in South Africa. These measurements and the recovery of the cores were supported by Sibanye-Stillwater, AngloGold Ashanti, the JST–JICA SATREPS project "Observational studies in South African mines to mitigate seismic risks", JSPS KAKENHI (Grant No. 21224012), the ICDP project "Drilling into Seismogenic Zones of M2.0–5.5 Earthquakes in South African Gold Mines", the JSPS Core-to-Core Program (B. Asia–Africa Science Platforms) "Research exchange based on the international scientific seismogenic-zone drilling projects in South Africa and India" (FY2017–2019), the MEXT Earthquake and Volcano Hazards Observation and Research Program (first and second programs) "Direct investigation of stress and materials in earthquake source regions from deep South African gold mines", Ritsumeikan University, Tohoku University, OYO Corporation, Fukada Geological Institute, the University of the Witwatersrand and the CSIR. We are deeply grateful to these organizations, and to all our collaborators and students.
 
 This repository would not exist without the DCDA method by Funato and Ito (2017) and the collaboration with the co-authors of Ogasawara et al. (2024). The course would not be possible without support from the Coaltech Research Association, OYO Corporation and the Japan–South Africa Geotech Consortium, Phepha. We thank them all.
+
+Hiroshi Ogasawara thanks his son, Hiroyuki Ogasawara, for guiding him in the use of generative AI. Without his help, the results of many years of work could not have been compiled so efficiently into this repository.
 
 ## References
 

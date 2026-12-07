@@ -1,0 +1,93 @@
+cff-version: 1.2.0
+message: |
+  If you use or reference the program codes, instructional materials or data in this repository, please cite it as follows.
+  本リポジトリのプログラムコード、解説資料、およびデータを引用・活用される場合は、以下の通り引用してください。
+
+  Note: If you wish to cite or refer to other specific versions, please check the GitHub Releases page or the "Versions" section on Zenodo.
+  ※他の特定のバージョンのDOIやコンテンツを参照なさりたい場合は、GitHubのReleasesページまたはZenodoの「Versions」欄でご確認ください。
+authors:
+  - family-names: "Ogasawara"
+    given-names: "Hiroshi"
+    affiliation: "Research Organization of Science and Technology (formerly College of Science and Engineering), Ritsumeikan University (立命館大学 総合科学技術研究機構(元:理工学部))"
+    orcid: "https://orcid.org/0000-0002-8193-7174"
+  - family-names: "Higashi"
+    given-names: "Mitsuya"
+    affiliation: "Mazda Motor Corporation (formerly Graduate School of Science and Engineering, Ritsumeikan University) (マツダ株式会社（元：立命館大学理工学研究科）)"
+    orcid: "https://orcid.org/0009-0000-6942-1725"
+  - family-names: "Mima"
+    given-names: "Yoshihiro"
+    affiliation: "OYO Corporation (formerly Graduate School of Science and Engineering, Ritsumeikan University) (応用地質株式会社（元：立命館大学理工学研究科）)"
+    orcid: "https://orcid.org/0009-0004-0228-3945"
+  - family-names: "Funato"
+    given-names: "Akio"
+    affiliation: "Fukada Geological Institute (公益財団法人深田地質研究所)"
+  - family-names: "Ito"
+    given-names: "Takatoshi"
+    affiliation: "Institute of Fluid Science, Tohoku University (東北大学 流体科学研究所)"
+    orcid: "https://orcid.org/0000-0003-1992-1224"
+  - family-names: "Yabe"
+    given-names: "Yasuo"
+    affiliation: "Tohoku University (東北大学)"
+    orcid: "https://orcid.org/0000-0003-0256-1904"
+title: "DCDA_3D_inversion: 3D stress inversion from DCDA values of cores from boreholes in different directions"
+version: "1.0.0"
+# DOI: added in v1.0.1 after Zenodo assigns it. Replace XXXXXXX with the Zenodo number and remove "# " at the start of the next line.
+# doi: "10.5281/zenodo.XXXXXXX"
+# date-released: change to the date of the GitHub release (YYYY-MM-DD).
+date-released: "2026-12-07"
+url: "https://github.com/RitsHiroshiO/DCDA_3D_inversion"
+repository-code: "https://github.com/RitsHiroshiO/DCDA_3D_inversion"
+license: MIT
+abstract: "3D stress inversion from the DCDA differential stress of cores from boreholes in different directions (MATLAB course material, Session 3 of the DCDA course, 27 November 2026)."
+keywords:
+  - "DCDA"
+  - "diametrical core deformation analysis"
+  - "in-situ stress"
+  - "3D stress inversion"
+  - "nonlinear least squares"
+  - "deep mines"
+  - "MATLAB"
+references:
+  - type: article
+    authors:
+      - family-names: "Funato"
+        given-names: "Akio"
+      - family-names: "Ito"
+        given-names: "Takatoshi"
+    title: "A new method of diametrical core deformation analysis for in-situ stress measurements"
+    journal: "International Journal of Rock Mechanics and Mining Sciences"
+    volume: 91
+    start: 112
+    end: 118
+    year: 2017
+    doi: "10.1016/j.ijrmms.2016.11.002"
+  - type: article
+    authors:
+      - family-names: "Ogasawara"
+        given-names: "Hiroshi"
+      - family-names: "Mima"
+        given-names: "Yoshihiro"
+      - family-names: "Ishida"
+        given-names: "Akimasa"
+      - family-names: "Mngadi"
+        given-names: "S."
+      - family-names: "Higashi"
+        given-names: "Mitsuya"
+      - family-names: "Yabe"
+        given-names: "Yasuo"
+      - family-names: "Funato"
+        given-names: "Akio"
+      - family-names: "Ito"
+        given-names: "Takatoshi"
+      - family-names: "Nakatani"
+        given-names: "Masao"
+      - family-names: "Durrheim"
+        given-names: "Raymond"
+    title: "A trial evaluation of rock core DCDA absolute shear stress measurement for routine quantitative mining hazard assessment in deep underground high stress mines"
+    journal: "Materials Transactions"
+    volume: 65
+    issue: 7
+    start: 817
+    end: 823
+    year: 2024
+    doi: "10.2320/matertrans.MT-Z2024004"
